@@ -4,7 +4,7 @@ This component implements the analytical modeling and geometric visualization of
 
 ## 📊 Visual Output
 
-The script renders a scaled 2D longitudinal cross-section ($\z–\r$ plane) illustrating the discharge dynamics and structural clearance criteria during the $t_{\mathrm{impact}} = 383\ \mathrm{ns}$ ballistic window:
+The script renders a scaled 2D longitudinal cross-section ($`z–r`$ plane) illustrating the discharge dynamics and structural clearance criteria during the $t_{\mathrm{impact}} = 383\ \mathrm{ns}$ ballistic window:
 
 * **Electrode Boundaries:** Maps the divergent Rogowski cathode nozzle ($z \leq 0$) and the hollow asymmetric Morin anode ($z \geq d$) including the central Bethe micro-orifice lips ($r_{\mathrm{ori}} = 0.2154\ \mathrm{mm}$).
 * **MHD Deflection Regimes:** Plots the parabolic transverse trajectories across three plasma confinement states: diffuse ($\delta_{\max} = 0.18\ \mathrm{mm}$, $r_c = 100\ \mu\mathrm{m}$), nominal ($\delta_{\max} = 0.32\ \mathrm{mm}$, $r_c = 75\ \mu\mathrm{m}$, $\theta_{\mathrm{inc}} = 38.1^\circ$), and tightly pinched worst-case ($\delta_{\max} = 0.45\ \mathrm{mm}$, $r_c = 60\ \mu\mathrm{m}$, $r_{\mathrm{env}} = 0.51\ \mathrm{mm}$).
